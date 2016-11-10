@@ -1,4 +1,4 @@
-# Welcome to the ACL2016_master1 wiki!
+# Welcome to the ACL2016_master1
 
 ####Répartition des taches sprint 1.0 : 
 ####1. Création de l'environnement graphique ~ Parwany
