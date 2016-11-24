@@ -13,11 +13,11 @@
 ####4. L'alien est detruit par un missile ~ Peters 
 ####5. Un alien peuvent lancer des bombes. ~ Mondy
 ####Répartition des taches sprint 2.0 :
-####sprint planning:
-####    -répartition des tâches Aurélien Brice
-####    -création diagramme ashmmat, Flavien
-####    -gradle + resolution execution test Florent
-####    -refractor
+sprint planning:
+-répartition des tâches Aurélien Brice
+-création diagramme ashmmat, Flavien
+-gradle + resolution execution test Florent
+-refractor
 ####Répartition des taches sprint 2.1 : 
 ####1.  ~ Nosari
 ####2.  ~ Parwany
