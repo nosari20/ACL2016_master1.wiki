@@ -21,7 +21,7 @@
 ###Répartition des taches sprint 2.1 : 
 ####1. Le vaisseau est attaqué par plusieurs aliens + modification patterns.  ~ Aurélien
 ####2. Le vaisseau peut résister à un certain nombre d’attaques + améliorer hitbox vaisseau, alien. ~ Flavien
-####3. Les tirs peuvent ricocher sur les murs + nouvelles directions pour les tirs + power up tire directionnel. ~ Florent
-####4. Le vaisseau peut améliorer sa résistance en détruisant des aliens + scores. ~ ashmmat
-####5. Le vaisseau est détruit au contact d’un alien + destruction tir. ~ Brice
+####3. Les tirs peuvent ricocher sur les murs + nouvelles directions pour les tirs + power up tire directionnel. ~ Brice
+####4. Le vaisseau peut améliorer sa résistance en détruisant des aliens + scores. ~ aschmat
+####5. Le vaisseau est détruit au contact d’un alien + destruction tir. ~ Florent
 ####6.(refractor)
